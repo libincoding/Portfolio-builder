@@ -1,0 +1,16 @@
+{
+  "name": "portfolio-builder",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n backend,frontend \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "test": "concurrently -n backend,frontend \"npm --prefix backend test\" \"npm --prefix frontend test\"",
+    "lint": "npm --prefix frontend run lint",
+    "build": "npm --prefix frontend run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "dependencies": {
+    "tailwindcss": "^4.1.18"
+  }
+}

@@ -1,0 +1,11 @@
+.app-container{padding:24px}
+.app-header{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;border-radius:12px;background:linear-gradient(90deg,#7209b7,#4cc9f0);color:#fff;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-icon{font-size:1.8rem;filter:drop-shadow(0 2px 4px rgba(0,0,0,.2))}
+.brand-text{display:flex;flex-direction:column;line-height:1.1}
+.brand-title{font-weight:800;font-size:1.4rem;letter-spacing:.2px}
+.brand-subtitle{font-size:.9rem;opacity:.9}
+.nav-links{display:flex;gap:12px}
+.nav-link{padding:10px 14px;border-radius:8px;background:rgba(255,255,255,.18);color:#fff;text-decoration:none;font-weight:600;transition:all .2s ease}
+.nav-link:hover{background:rgba(255,255,255,.28);transform:translateY(-1px)}
+.app-main{margin-top:24px}

@@ -1,0 +1,81 @@
+/* Simple linear gradient */
+.gradient-text {
+    display: inline-block;
+    background: linear-gradient(45deg, #4f46e5, #06b6d4, #10b981);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+/* Animated gradient */
+.animated-gradient-text {
+    display: inline-block;
+    background: linear-gradient(90deg, #4f46e5, #06b6d4, #10b981, #4f46e5);
+    background-size: 300% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    animation: gradient-flow 4s ease infinite;
+}
+
+@keyframes gradient-flow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Subtle gradient */
+.subtle-gradient-text {
+    display: inline-block;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+/* Bold tech gradient */
+.tech-gradient-text {
+    display: inline-block;
+    background: linear-gradient(90deg, #00dbde 0%, #fc00ff 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    font-weight: bold;
+}
+
+/* Multi-color gradient */
+.rainbow-gradient-text {
+    display: inline-block;
+    background: linear-gradient(
+        to right,
+        #ff0000 0%,
+        #ff9900 20%,
+        #33cc33 40%,
+        #3399ff 60%,
+        #cc33ff 80%,
+        #ff0066 100%
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+/* CSS Variables for easy customization */
+:root {
+    --gradient-primary: linear-gradient(45deg, #4f46e5, #06b6d4, #10b981);
+    --gradient-secondary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.custom-gradient-text {
+    display: inline-block;
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}

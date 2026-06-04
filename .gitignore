@@ -1,0 +1,17 @@
+# Node
+node_modules/
+
+# Env
+.env
+**/.env
+*.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Vite/Build
+frontend/dist/
+backend/coverage/

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#070A12"/>
+      <stop offset="0.55" stop-color="#0B1020"/>
+      <stop offset="1" stop-color="#050814"/>
+    </linearGradient>
+    <radialGradient id="blobA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(280 240) rotate(20) scale(520 420)">
+      <stop stop-color="#FF3D8D" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FF3D8D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blobB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(930 200) rotate(-12) scale(520 420)">
+      <stop stop-color="#00B0FF" stop-opacity="0.48"/>
+      <stop offset="1" stop-color="#00B0FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blobC" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 720) rotate(12) scale(560 420)">
+      <stop stop-color="#22C55E" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#22C55E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#00B0FF"/>
+    </linearGradient>
+    <filter id="shadow" x="-40" y="-40" width="1280" height="980" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="22" stdDeviation="26" flood-color="#000000" flood-opacity="0.52"/>
+    </filter>
+    <filter id="blur14" x="-40" y="-40" width="1280" height="980" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="900" rx="78" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="900" rx="78" fill="url(#blobA)"/>
+  <rect x="0" y="0" width="1200" height="900" rx="78" fill="url(#blobB)"/>
+  <rect x="0" y="0" width="1200" height="900" rx="78" fill="url(#blobC)"/>
+
+  <g opacity="0.92">
+    <text x="86" y="130" fill="#EDE9FE" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial" font-size="34" font-weight="650" letter-spacing="0.3">Onboarding Kit</text>
+    <text x="86" y="174" fill="#EDE9FE" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial" font-size="68" font-weight="900" letter-spacing="-1.8">Create your portfolio</text>
+    <text x="86" y="220" fill="#EDE9FE" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial" font-size="28" font-weight="550" opacity="0.72">Pick a look. Add your work. Publish.</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="82" y="278" width="1036" height="560" rx="56" fill="url(#glass)" stroke="#FFFFFF" stroke-opacity="0.14"/>
+
+    <g opacity="0.95">
+      <rect x="122" y="322" width="320" height="206" rx="32" fill="#FFFFFF" fill-opacity="0.10"/>
+      <rect x="466" y="322" width="320" height="206" rx="32" fill="#FFFFFF" fill-opacity="0.08"/>
+      <rect x="810" y="322" width="268" height="206" rx="32" fill="#FFFFFF" fill-opacity="0.08"/>
+    </g>
+
+    <g opacity="0.9">
+      <rect x="122" y="560" width="446" height="238" rx="36" fill="#FFFFFF" fill-opacity="0.08"/>
+      <rect x="592" y="560" width="486" height="238" rx="36" fill="#FFFFFF" fill-opacity="0.10"/>
+    </g>
+
+    <g opacity="0.9">
+      <rect x="146" y="346" width="128" height="18" rx="999" fill="#FFFFFF" fill-opacity="0.22"/>
+      <rect x="146" y="378" width="210" height="12" rx="999" fill="#FFFFFF" fill-opacity="0.12"/>
+      <rect x="146" y="404" width="176" height="12" rx="999" fill="#FFFFFF" fill-opacity="0.12"/>
+
+      <rect x="490" y="346" width="160" height="18" rx="999" fill="#FFFFFF" fill-opacity="0.18"/>
+      <rect x="490" y="378" width="240" height="12" rx="999" fill="#FFFFFF" fill-opacity="0.12"/>
+      <rect x="490" y="404" width="190" height="12" rx="999" fill="#FFFFFF" fill-opacity="0.12"/>
+
+      <rect x="834" y="346" width="120" height="18" rx="999" fill="#FFFFFF" fill-opacity="0.18"/>
+      <rect x="834" y="378" width="190" height="12" rx="999" fill="#FFFFFF" fill-opacity="0.12"/>
+      <rect x="834" y="404" width="150" height="12" rx="999" fill="#FFFFFF" fill-opacity="0.12"/>
+    </g>
+
+    <g>
+      <circle cx="980" cy="704" r="78" fill="url(#accent)"/>
+      <circle cx="980" cy="704" r="78" fill="#FFFFFF" fill-opacity="0.10"/>
+      <path d="M946 738c22-58 50-58 68 0" stroke="#070A12" stroke-opacity="0.42" stroke-width="12" stroke-linecap="round"/>
+      <circle cx="980" cy="672" r="24" fill="#070A12" fill-opacity="0.38"/>
+    </g>
+  </g>
+
+  <g opacity="0.62" filter="url(#blur14)">
+    <path d="M240 736c-62-56-68-156 12-222 84-70 198-66 264 10 52 60 52 146-8 216-78 92-190 94-268-4z" fill="#00B0FF"/>
+    <path d="M840 292c-72-64-70-170 16-240 90-72 210-64 284 20 62 70 54 174-18 240-92 84-214 76-282-20z" fill="#FF3D8D"/>
+  </g>
+</svg>

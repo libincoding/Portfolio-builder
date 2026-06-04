@@ -1,0 +1,523 @@
+:root {
+  --builder-skill-accent: linear-gradient(90deg, #6366f1, #a855f7);
+  --builder-skill-bg: rgba(255, 255, 255, 0.92);
+  --builder-skill-border: rgba(99, 102, 241, 0.18);
+  --builder-skill-shadow: 0 12px 30px rgba(15, 23, 42, 0.12);
+}
+
+.builder-skill-grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.builder-skill-card {
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: var(--builder-skill-bg);
+  border: 1px solid var(--builder-skill-border);
+  box-shadow: var(--builder-skill-shadow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.builder-skill-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(99, 102, 241, 0.35);
+  box-shadow: 0 16px 40px rgba(99, 102, 241, 0.16);
+}
+
+.builder-skill-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.builder-skill-name {
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.builder-skill-value {
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  background: rgba(99, 102, 241, 0.12);
+  color: #4f46e5;
+  font-weight: 700;
+}
+
+.builder-skill-track {
+  width: 100%;
+  height: 8px;
+  border-radius: 9999px;
+  background: #e2e8f0;
+  overflow: hidden;
+}
+
+.builder-skill-fill {
+  height: 100%;
+  background: var(--builder-skill-accent);
+  border-radius: 9999px;
+}
+
+.builder-section-handle {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  right: 8px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 0 10px;
+  border-radius: 10px;
+  background: rgba(15, 23, 42, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #e2e8f0;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  opacity: 0;
+  transform: translateY(-4px);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.builder-section-handle span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #e2e8f0;
+}
+
+.builder-section-handle button {
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.08);
+  color: inherit;
+  border-radius: 8px;
+  width: 26px;
+  height: 26px;
+  display: grid;
+  place-items: center;
+  cursor: grab;
+}
+
+.builder-section-card:hover .builder-section-handle,
+.builder-section-card:focus-within .builder-section-handle {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.ai-gen__promptStack {
+  display: grid;
+  gap: 10px;
+}
+
+.ai-gen__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ai-gen__chip {
+  appearance: none;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(226, 232, 240, 0.92);
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.ai-gen__chip:hover {
+  transform: translateY(-1px);
+  border-color: rgba(99, 102, 241, 0.45);
+  box-shadow: 0 10px 22px rgba(99, 102, 241, 0.18);
+}
+
+.ai-gen__chip:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.35), 0 10px 22px rgba(99, 102, 241, 0.18);
+}
+
+.ai-gen__chip.is-selected {
+  border-color: rgba(99, 102, 241, 0.65);
+  background: rgba(99, 102, 241, 0.16);
+  box-shadow: 0 14px 28px rgba(99, 102, 241, 0.22);
+}
+
+.ai-gen__presetGrid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  margin: 6px 0 14px;
+}
+
+.ai-gen__presetCard {
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow: 0 16px 40px rgba(2, 6, 23, 0.24);
+  overflow: hidden;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+  backdrop-filter: blur(10px);
+}
+
+.ai-gen__presetCard:hover {
+  transform: translateY(-2px);
+  border-color: rgba(99, 102, 241, 0.4);
+  box-shadow: 0 18px 50px rgba(99, 102, 241, 0.18), 0 16px 40px rgba(2, 6, 23, 0.26);
+}
+
+.ai-gen__presetCard.is-selected {
+  border-color: rgba(99, 102, 241, 0.62);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.18), 0 18px 50px rgba(99, 102, 241, 0.18);
+}
+
+.ai-gen__presetThumb {
+  height: 108px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.ai-gen__presetThumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.ai-gen__presetThumbFallback {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.22), rgba(168, 85, 247, 0.14), rgba(255, 255, 255, 0.04));
+}
+
+.ai-gen__presetBody {
+  padding: 10px 10px 12px;
+  display: grid;
+  gap: 6px;
+}
+
+.ai-gen__presetName {
+  font-size: 13px;
+  font-weight: 800;
+  color: rgba(226, 232, 240, 0.96);
+}
+
+.ai-gen__presetMeta {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: rgba(148, 163, 184, 0.95);
+  text-transform: capitalize;
+}
+
+.ai-gen__presetActions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.ai-gen__btn {
+  appearance: none;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(226, 232, 240, 0.95);
+  padding: 8px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.ai-gen__btn:hover {
+  transform: translateY(-1px);
+  border-color: rgba(99, 102, 241, 0.45);
+  box-shadow: 0 12px 26px rgba(99, 102, 241, 0.18);
+}
+
+.ai-gen__btn:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.35), 0 12px 26px rgba(99, 102, 241, 0.18);
+}
+
+.ai-gen__btn--primary {
+  border-color: rgba(99, 102, 241, 0.6);
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.9), rgba(168, 85, 247, 0.85));
+  box-shadow: 0 14px 30px rgba(99, 102, 241, 0.25);
+}
+
+.ai-gen__btn--ghost {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.ai-gen__optionGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 10px;
+}
+
+.ai-gen__optionGrid--stack {
+  grid-template-columns: 1fr;
+}
+
+.ai-gen__optionCard {
+  text-align: left;
+  display: grid;
+  grid-template-columns: 42px 1fr;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.05);
+  color: rgba(226, 232, 240, 0.95);
+  cursor: pointer;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease, background 0.22s ease;
+  backdrop-filter: blur(10px);
+}
+
+.ai-gen__optionCard:hover {
+  transform: translateY(-2px);
+  border-color: rgba(99, 102, 241, 0.45);
+  box-shadow: 0 18px 50px rgba(99, 102, 241, 0.16);
+}
+
+.ai-gen__optionCard:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.35), 0 18px 50px rgba(99, 102, 241, 0.16);
+}
+
+.ai-gen__optionCard.is-selected {
+  border-color: rgba(99, 102, 241, 0.7);
+  background: rgba(99, 102, 241, 0.12);
+}
+
+.ai-gen__optionPreview {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 10px 20px rgba(2, 6, 23, 0.28);
+}
+
+.ai-gen__optionText {
+  min-width: 0;
+  display: grid;
+  gap: 2px;
+}
+
+.ai-gen__optionName {
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.ai-gen__optionDesc {
+  font-size: 11px;
+  color: rgba(148, 163, 184, 0.95);
+  line-height: 1.25;
+}
+
+.ai-gen__advanced {
+  margin-top: 10px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+  overflow: hidden;
+}
+
+.ai-gen__advanced summary {
+  cursor: pointer;
+  padding: 10px 12px;
+  font-size: 12px;
+  font-weight: 800;
+  color: rgba(226, 232, 240, 0.92);
+  list-style: none;
+}
+
+.ai-gen__advanced summary::-webkit-details-marker {
+  display: none;
+}
+
+.ai-gen__advancedBody {
+  padding: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.ai-gen__tagInput {
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.05);
+  padding: 10px;
+  display: grid;
+  gap: 8px;
+  cursor: text;
+  transition: box-shadow 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.ai-gen__tagInput:focus-within {
+  border-color: rgba(99, 102, 241, 0.55);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.25), 0 16px 42px rgba(99, 102, 241, 0.16);
+}
+
+.ai-gen__tagRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.ai-gen__tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 999px;
+  border: 1px solid rgba(99, 102, 241, 0.35);
+  background: rgba(99, 102, 241, 0.14);
+  padding: 6px 8px;
+  color: rgba(226, 232, 240, 0.95);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.ai-gen__tagRemove {
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.08);
+  color: rgba(226, 232, 240, 0.95);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  line-height: 1;
+  padding: 0;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.ai-gen__tagRemove:hover {
+  transform: scale(1.05);
+  border-color: rgba(99, 102, 241, 0.45);
+  box-shadow: 0 10px 20px rgba(99, 102, 241, 0.16);
+}
+
+.ai-gen__tagText {
+  flex: 1;
+  min-width: 160px;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: rgba(226, 232, 240, 0.95);
+  font-size: 13px;
+  padding: 6px 2px;
+}
+
+.ai-gen__tagText::placeholder {
+  color: rgba(148, 163, 184, 0.9);
+}
+
+.ai-gen__tagMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  color: rgba(148, 163, 184, 0.95);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.ai-gen__tagClear {
+  appearance: none;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.04);
+  color: rgba(226, 232, 240, 0.95);
+  padding: 6px 10px;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: 900;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.ai-gen__tagClear:hover {
+  transform: translateY(-1px);
+  border-color: rgba(99, 102, 241, 0.45);
+  box-shadow: 0 12px 26px rgba(99, 102, 241, 0.16);
+}
+
+body:not(.dark-mode) .ai-gen__chip {
+  border-color: rgba(15, 23, 42, 0.12);
+  background: rgba(15, 23, 42, 0.03);
+  color: rgba(15, 23, 42, 0.86);
+}
+
+body:not(.dark-mode) .ai-gen__presetCard {
+  border-color: rgba(15, 23, 42, 0.08);
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 18px 48px rgba(2, 6, 23, 0.08);
+}
+
+body:not(.dark-mode) .ai-gen__presetName {
+  color: rgba(15, 23, 42, 0.92);
+}
+
+body:not(.dark-mode) .ai-gen__presetMeta,
+body:not(.dark-mode) .ai-gen__optionDesc,
+body:not(.dark-mode) .ai-gen__tagMeta {
+  color: rgba(71, 85, 105, 0.92);
+}
+
+body:not(.dark-mode) .ai-gen__btn,
+body:not(.dark-mode) .ai-gen__optionCard,
+body:not(.dark-mode) .ai-gen__tagInput,
+body:not(.dark-mode) .ai-gen__advanced {
+  border-color: rgba(15, 23, 42, 0.1);
+  background: rgba(15, 23, 42, 0.03);
+  color: rgba(15, 23, 42, 0.9);
+}
+
+body:not(.dark-mode) .ai-gen__tag {
+  color: rgba(15, 23, 42, 0.9);
+  background: rgba(99, 102, 241, 0.12);
+  border-color: rgba(99, 102, 241, 0.28);
+}
+
+body:not(.dark-mode) .ai-gen__tagText {
+  color: rgba(15, 23, 42, 0.9);
+}
+
+/* Keep AI sidebar controls readable in the dark builder shell, even when global theme is light. */
+.pb-shell .ai-gen__presetCard {
+  border-color: rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow: 0 16px 40px rgba(2, 6, 23, 0.24);
+}
+
+.pb-shell .ai-gen__presetName,
+.pb-shell .ai-gen__optionName,
+.pb-shell .ai-gen__btn,
+.pb-shell .ai-gen__tagText,
+.pb-shell .ai-gen__advanced summary {
+  color: rgba(226, 232, 240, 0.95);
+}
+
+.pb-shell .ai-gen__presetMeta,
+.pb-shell .ai-gen__optionDesc,
+.pb-shell .ai-gen__tagMeta {
+  color: rgba(148, 163, 184, 0.95);
+}
+
+.pb-shell .ai-gen__btn,
+.pb-shell .ai-gen__optionCard,
+.pb-shell .ai-gen__tagInput,
+.pb-shell .ai-gen__advanced {
+  border-color: rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.05);
+  color: rgba(226, 232, 240, 0.95);
+}
